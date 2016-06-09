@@ -1,4 +1,4 @@
-# Blog Styles Documentation
+# Style Documentation
 
 ## Post Authors
 
