@@ -20,3 +20,7 @@ Note that code blocks will wrap by default. To disable wrapping, add `.no-wrap` 
 ## Post Graphics
 
 `<img src=“[source]” class=“post-graphic” width=“[width]” height=“[height]”>`
+
+## Truncating Posts
+
+Add `[[MORE]]` on an empty line to set the point at which the post will be truncated on the blog’s main page.
