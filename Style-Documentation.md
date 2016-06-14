@@ -15,6 +15,7 @@ The markup contains a script that will look for this element and fill in the aut
 
 **Block**:
 `<pre class=“pre”><code class=“monospace”>[code here]</code></pre>`
+
 Note that code blocks will wrap by default. To disable wrapping, add `.no-wrap` to the `<code>` element and it will scroll horizontally.
 
 ## Post Graphics
